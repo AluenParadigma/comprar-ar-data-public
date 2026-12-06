@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T18:48:42.551042+00:00",
+  "generated_at": "2026-12-06T18:06:13.913352+00:00",
   "source": "COMPR.AR",
   "source_url": "https://comprar.gob.ar/Compras.aspx?qs=W1HXHGHtH10=",
   "universe": "Licitaciones de apertura próxima",
-  "total_records": 362,
+  "total_records": 363,
   "data": [
     {
       "numero_proceso": "38/19-0592-LPU26",
@@ -4708,6 +4708,19 @@
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "49-0003-LPR26",
+      "nombre_proceso": "Contratación servicio de voz y datos para el Instituto Nacional de Vitivinicultura",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "20/01/2027 12:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "49/00 - Instituto Nacional de Vitivinicultura",
+      "servicio_administrativo_financiero": "609 - Instituto Nacional de Vitivinicultura",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     }
