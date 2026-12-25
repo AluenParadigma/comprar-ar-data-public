@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:17:47.042592+00:00",
+  "generated_at": "2026-12-25T15:58:56.957111+00:00",
   "source": "COMPR.AR",
   "source_url": "https://comprar.gob.ar/Compras.aspx?qs=W1HXHGHtH10=",
   "universe": "Licitaciones de apertura próxima",
-  "total_records": 287,
+  "total_records": 288,
   "data": [
     {
       "numero_proceso": "84/20-1795-LPR26",
@@ -3733,6 +3733,19 @@
       "servicio_administrativo_financiero": "852 - Superintendencia de Riesgos del Trabajo",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "38/8-1423-LPR26",
+      "nombre_proceso": "ADQUIRIR HERRAMIENTAS, ROPA DE TRABAJO, REPUESTOS PARA TRACTORES Y MOTO GUADAÑAS PARA BNZA",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "08/02/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "38/008 - Base Naval Zárate",
+      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     }
