@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T16:28:04.006263+00:00",
+  "generated_at": "2026-12-27T16:28:59.291214+00:00",
   "source": "COMPR.AR",
   "source_url": "https://comprar.gob.ar/Compras.aspx?qs=W1HXHGHtH10=",
   "universe": "Licitaciones de apertura próxima",
-  "total_records": 288,
+  "total_records": 289,
   "data": [
     {
       "numero_proceso": "84/20-1795-LPR26",
@@ -3746,6 +3746,19 @@
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "289-0004-LPR26",
+      "nombre_proceso": "ADQUISICIÓN DE TEODOLITO MAGNETOMÉTRICO D/I FLUXGATE O DE COMPUERTA DE FLUJO UNIDIRECCIONAL",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "10/02/2027 11:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "289 - Dirección General de Administración-SMN",
+      "servicio_administrativo_financiero": "452 - Servicio Metereológico Nacional",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     }
