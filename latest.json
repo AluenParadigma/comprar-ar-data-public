@@ -1,608 +1,10 @@
 {
-  "generated_at": "2026-12-28T20:15:58.833771+00:00",
+  "generated_at": "2026-12-29T17:28:55.075623+00:00",
   "source": "COMPR.AR",
   "source_url": "https://comprar.gob.ar/Compras.aspx?qs=W1HXHGHtH10=",
   "universe": "Licitaciones de apertura próxima",
-  "total_records": 280,
+  "total_records": 261,
   "data": [
-    {
-      "numero_proceso": "84/3-1808-LPR26",
-      "nombre_proceso": "SERVICIO DE RECARGA DE OXÍGENO MEDICINAL PARA EL HMCC - PERIODO 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/18-1903-LPR26",
-      "nombre_proceso": "CONTRATACIÓN DEL SERVICIO DE RECARGA DE MATAFUEGOS EN EL ÁMBITO DE LA VIta BRIGADA DE MONTAÑA",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/18 - Comando de la Brigada de Montaña VI",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/18-1907-LPR26",
-      "nombre_proceso": "CONTRATACIÓN DEL SERVICIO DE ALQUILER DE FOTOCOPIADORAS EN EL ÁMBITO DE LA VIta BRIGADA DE MONTAÑA",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/18 - Comando de la Brigada de Montaña VI",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "74/34-0028-LPU26",
-      "nombre_proceso": "Adquisición de Torres de Comunicaciones",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "74/34 - Direccion de Lucha Contra Incendios Forestales y Emergencias - Administración de Parques Nacionales",
-      "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "340/1-0030-LPR26",
-      "nombre_proceso": "ADQUISICIÓN DE REPUESTOS DE AUTOMOTORES Y MAQUINARIAS - SOSTÉN LOGÍSTICO ANTÁRTICO",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "340/001 - Dirección General de Administración - SSSLD",
-      "servicio_administrativo_financiero": "376 - Subsecretaría de Planeamiento Operativo y Servicio Logístico de la Defensa",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "40/16-0395-LPR26",
-      "nombre_proceso": "ADQUISICION DE PACK DE BATERIAS PARA RADIOBALIZAS ELT",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "40/016 - AREA MATERIAL QUILMES",
-      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/13-0818-LPU26",
-      "nombre_proceso": "Adquisicion de material de laboratorio",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 08:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/13 - Dirección de Remonta y Veterinaria",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/37-0622-LPU26",
-      "nombre_proceso": "SUTURAS,EQUIPO P/ADMINISTRACION DE SOLUCIONES",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/37 - Hospital Naval Puerto Belgrano",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/3-1819-LPR26",
-      "nombre_proceso": "SERVICIO DE RECOLECCION DE RESIDUOS PATOLOGICOS PARA EL HMCC - 1ER TRIMESTRE 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/16-1794-LPR26",
-      "nombre_proceso": "RECARGA DE GAS A GRANEL (ZEPELIN)- 1ER TRIMESTRE AÑO 2027- CDO BR BL II",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/16 - Comando Brigada Blindada II",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/3-1320-LPR26",
-      "nombre_proceso": "ADQUISICION SERVICIO INTEGRAL DE FUMIGACION Y CONTROL DE PLAGAS (BNPB)",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/03 - UOC de la Intendencia Naval Puerto Belgrano - Armada Argentina",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/89-1800-LPR26",
-      "nombre_proceso": "Adquisición de víveres especiales",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/89 - Dirección General de Educación",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/8-0939-LPU26",
-      "nombre_proceso": "ADQUISICIÓN DE REACTIVOS PARA LABORATORIO PARA EL H GRL 602 - HMCM",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/08 - Hospital General 602 Campo de Mayo",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/26-0798-LPU26",
-      "nombre_proceso": "ADQUISICIÓN DE PRODUCTOS MEDICOS DESCARTABLES PARA EL HOSPITAL MILITAR CENTRAL",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/26 - Hospital Militar Central 601",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/26-0820-LPU26",
-      "nombre_proceso": "ADQUISICION DE INSUMOS MEDICOS PARA INTERNACION DEL HOSPITAL MILITAR CENTRAL",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/26 - Hospital Militar Central 601",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/6-0629-LPU26",
-      "nombre_proceso": "ADQUISICION DE FRUTAS Y VERDURAS 1° TRIM. PARA DESTINOS CON ASIENTO EN LA INTENDENCIA NAVAL USHUAIA",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/6 - INTENDENCIA NAVAL USHUAIA",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/12-0623-LPU26",
-      "nombre_proceso": "ADQUISICIÓN DE ENFRIADORES DE AGUA MEKO 360 PARA UNIDADES DEPENDIENTES DEL COFM.",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 09:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/12 - Comando de la Flota de Mar",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/1-1438-LPR26",
-      "nombre_proceso": "Adquisición de disyuntores, llave termomagnética, cable unipolar y otros elementos afines.",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 09:30 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/01 - ARSENAL NAVAL PUERTO BELGRANO",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "46/1-0215-CDI26",
-      "nombre_proceso": "SERVICIO DE VERIFICACION TECNICA VEHICULAR - RTO",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "46/01 - 19° Bahía Blanca - DNV",
-      "servicio_administrativo_financiero": "604 - Dirección Nacional de Vialidad",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/38-0224-CDI26",
-      "nombre_proceso": "SERVICIO DE SOPORTE Y MANTENIMIENTO DEL SISTEMA INFORMÀTICO DEL LABORATORIO",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/38 - MINISTERIO DE DEFENSA - ARMADA ARGENTINA - HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DOCTOR PEDRO MALLO",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "38/38-1441-LPR26",
-      "nombre_proceso": "Reparación de cielorrasos del Hospital Naval Buenos Aires Cirujano Mayor Dr. PEDRO MALLO.",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "38/38 - MINISTERIO DE DEFENSA - ARMADA ARGENTINA - HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DOCTOR PEDRO MALLO",
-      "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "74/3-0658-LPR26",
-      "nombre_proceso": "Provisión de alimentos para armado de viandas de ataque inicial y refuerzo ampliado para PN Lanín",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "74/003 - Parque Nacional Lanin",
-      "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "40/47-0154-LPU26",
-      "nombre_proceso": "Adquisición de víveres secos para la E.S.F.A.C.",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/47",
-      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "40/39-0335-LPR26",
-      "nombre_proceso": "Adquisición de víveres secos",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "40/039 - UOC DPTO CDR",
-      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "40/39-0338-LPR26",
-      "nombre_proceso": "Adquisición de víveres frescos",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "40/039 - UOC DPTO CDR",
-      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "40/47-0192-LPU26",
-      "nombre_proceso": "Adquisición de Víveres (Frutas y Verduras) para la ESCUELA DE AVIACION MILITAR",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/47",
-      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/22-1113-CDI26",
-      "nombre_proceso": "ADQUISICION DE SERVICIO DE RECARGA DE MATAFUEGOS EJERCICIO 2027",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/022 - Escuadrón 56 \"Gualeguaychú\"",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/41-1292-CDI26",
-      "nombre_proceso": "ADQUISICIÓN DE RESMAS DE PAPEL TIPO A4, OFICIO Y FOTOGRAFICO",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/41 - SERVICIO ADMINISTRATIVO FINANCIERO DESCONCENTRADO \"ESCUADRÓN 53 JUJUY\"",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "487-0096-LPU26",
-      "nombre_proceso": "ADQUISICIÓN DE MEDICAMENTOS CON CADENA DE FRÍO, MONOCLONALES.",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
-      "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/55-1243-CDI26",
-      "nombre_proceso": "ADQUISICION DE COMPONENTES INFORMATICOS",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/055 - Destacamento Movil 4",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "279-0006-LPU26",
-      "nombre_proceso": "Adquisición de bidones de agua potable envasada en origen para la denominada Zona I",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "279/000 - Departamento de Compras - PSA",
-      "servicio_administrativo_financiero": "382 - Policia de Seguridad Aeroportuaria",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/3-1901-LPR26",
-      "nombre_proceso": "ADQUISICIÓN DE BIDONES DE AGUA PARA EL CDO DE 1 Y UNIDADES DEPENDIENTES - PERÍODO 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/55-1147-CDI26",
-      "nombre_proceso": "ADQUISICION DE ALIMENTO PARA PERROS",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/055 - Destacamento Movil 4",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/41-1221-CDI26",
-      "nombre_proceso": "ADQ DE CARTUCHOS TONER, Y TINTAS PARA IMPRESORAS PARA EL ESC. REF. 53 \"JUJUY\", SSUUDD",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 10:30 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/41 - SERVICIO ADMINISTRATIVO FINANCIERO DESCONCENTRADO \"ESCUADRÓN 53 JUJUY\"",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "68-0152-CDI26",
-      "nombre_proceso": "SERVICIO DE CONTROL INTEGRADO DE PLAGAS - INER \"DR. EMILIO CONI\"",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 11:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "68/00 - ANLIS \"DR. CARLOS G. MALBRAN\" - DEPARTAMENTO DE ADMINISTRACION DE BIENES",
-      "servicio_administrativo_financiero": "906 - Administración Nacional de Laboratorios e Institutos de Salud “Dr. Carlos Malbrán”",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/3-1778-LPR26",
-      "nombre_proceso": "ADQUISICION DE REPUESTOS Y ACCESORIOS PARA EL CDO DE 1 Y UNIDADES DEPENDIENTES - 1ER TRIMESTRE 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 11:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/145-0289-LPR26",
-      "nombre_proceso": "ADQUISICIÓN DE NEUMÁTICOS PARA EL PARQUE AUTOMOTOR DE LA REGIÓN IX Y UUTT",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 11:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/145 - REGION IX",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "279-0022-CDI26",
-      "nombre_proceso": "Adquisición de herramientas para gestión tecnológica",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 11:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "279/000 - Departamento de Compras - PSA",
-      "servicio_administrativo_financiero": "382 - Policia de Seguridad Aeroportuaria",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "37/145-0285-LPR26",
-      "nombre_proceso": "ADQUISICIÓN DE ELEMENTOS DE LIMPIEZA",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 11:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "37/145 - REGION IX",
-      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/3-1935-LPR26",
-      "nombre_proceso": "PROVISIÓN E INSTALACIÓN DE SISTEMA DE VIDEOVIGILANCIA HMCC - 1ER TRIMESTRE 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 12:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "76-0005-LPR26",
-      "nombre_proceso": "CONTRATACIÓN DE LA SOLUCIÓN INTEGRAL DE PROTECCIÓN ANTIVIRUS-ANTISPAM-ANTIMALWARE",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 12:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "76/000 - Gerencia de Administración y Capital Humano - SIGEN",
-      "servicio_administrativo_financiero": "109 - Sindicatura General de la Nación",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "67-0033-CDI26",
-      "nombre_proceso": "Construcción de tabique divisorio en la Oficina de Dirección del RNDCPH",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 12:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "67 - Departamento de compras y contrataciones- INCUCAI",
-      "servicio_administrativo_financiero": "905 - Instituto Nacional Central Único Coordinador de Ablación e Implante",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "68-0154-CDI26",
-      "nombre_proceso": "ADQUISICION DE INSUMOS DESCARTABLES - INP \"DR. MARIO FATALA CHABEN\"",
-      "tipo_proceso": "Contratación Directa",
-      "fecha_apertura": "29/12/2026 12:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "68/00 - ANLIS \"DR. CARLOS G. MALBRAN\" - DEPARTAMENTO DE ADMINISTRACION DE BIENES",
-      "servicio_administrativo_financiero": "906 - Administración Nacional de Laboratorios e Institutos de Salud “Dr. Carlos Malbrán”",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "66-0010-LPU26",
-      "nombre_proceso": "Adquisición de Equipos y Accesorios- LNC INAME",
-      "tipo_proceso": "Licitación Pública",
-      "fecha_apertura": "29/12/2026 12:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "66/00 - Dirección de Compras, Suministros, Logística y Arquitectura - ANMAT",
-      "servicio_administrativo_financiero": "904 - Administración Nacional de Medicamentos, Alimentos y Tecnología Médica - ANMAT",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "84/3-1915-LPR26",
-      "nombre_proceso": "SERVICIO DE VTV PARA EL CDO DE 1 Y UNIDADES DEPENDIENTES - 1ER TRIMESTRE 2027",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 13:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
-      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
-    {
-      "numero_proceso": "30-0029-LPR26",
-      "nombre_proceso": "Adquisición de Licencias de Antivirus por un (01) AÑO",
-      "tipo_proceso": "Licitación Privada",
-      "fecha_apertura": "29/12/2026 14:00 Hrs.",
-      "estado": "Publicado",
-      "unidad_ejecutora": "30/00 - División Contrataciones - Policia Federal Argentina",
-      "servicio_administrativo_financiero": "326 - Super Intendencia de la Administracion de la Policia Federal",
-      "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
-      "detail_status": "NO_DIRECT_URL",
-      "detail_text": ""
-    },
     {
       "numero_proceso": "38-0597-LPU26",
       "nombre_proceso": "SERVICIO DE MANTENIMIENTO, SOPORTE TÉCNICO Y ASISTENCIA A LOS USUARIOS DE LOS SISTEMAS SIGEP Y SICOF",
@@ -612,7 +14,7 @@
       "unidad_ejecutora": "38/00 - JEFATURA ADMINISTRATIVA FINANCIERA DE LA ARMADA",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -625,7 +27,7 @@
       "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -638,7 +40,7 @@
       "unidad_ejecutora": "84/37 - Hospital Militar Regional Córdoba",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -651,7 +53,7 @@
       "unidad_ejecutora": "84/143-JEFATURA DE AGRUPACION DE ARTILLERIA DE CAMPAÑA 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -664,7 +66,7 @@
       "unidad_ejecutora": "84/143-JEFATURA DE AGRUPACION DE ARTILLERIA DE CAMPAÑA 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -677,7 +79,7 @@
       "unidad_ejecutora": "84/143-JEFATURA DE AGRUPACION DE ARTILLERIA DE CAMPAÑA 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -690,7 +92,7 @@
       "unidad_ejecutora": "84/143-JEFATURA DE AGRUPACION DE ARTILLERIA DE CAMPAÑA 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -703,7 +105,7 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -716,7 +118,7 @@
       "unidad_ejecutora": "38/12 - Comando de la Flota de Mar",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -729,7 +131,7 @@
       "unidad_ejecutora": "84/13 - Dirección de Remonta y Veterinaria",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -742,7 +144,7 @@
       "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -755,7 +157,7 @@
       "unidad_ejecutora": "84/26 - Hospital Militar Central 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -768,7 +170,7 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -781,7 +183,7 @@
       "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/51",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -794,7 +196,7 @@
       "unidad_ejecutora": "84/03 - Comando de la 1ra División de Ejército",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -807,7 +209,7 @@
       "unidad_ejecutora": "47 - Dpto. de Compras y Servicios- INIDEP",
       "servicio_administrativo_financiero": "607 - Instituto Nacional de Investigación y Desarrollo Pesquero",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -820,7 +222,7 @@
       "unidad_ejecutora": "16/000 - Dirección General de Administración-ARN",
       "servicio_administrativo_financiero": "112 - Autoridad Regulatoria Nuclear",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -833,7 +235,7 @@
       "unidad_ejecutora": "38/008 - Base Naval Zárate",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -846,7 +248,7 @@
       "unidad_ejecutora": "38/18 - Division Contrataciones - Comando de Transportes Navales",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -859,7 +261,7 @@
       "unidad_ejecutora": "38/03 - UOC de la Intendencia Naval Puerto Belgrano - Armada Argentina",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -872,7 +274,7 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -885,7 +287,7 @@
       "unidad_ejecutora": "84/22 - Comando de Brigada de Monte XII",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -898,7 +300,7 @@
       "unidad_ejecutora": "68/00 - ANLIS \"DR. CARLOS G. MALBRAN\" - DEPARTAMENTO DE ADMINISTRACION DE BIENES",
       "servicio_administrativo_financiero": "906 - Administración Nacional de Laboratorios e Institutos de Salud “Dr. Carlos Malbrán”",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -911,7 +313,7 @@
       "unidad_ejecutora": "38/6 - INTENDENCIA NAVAL USHUAIA",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -924,7 +326,7 @@
       "unidad_ejecutora": "37/048 - Escuadrón 25 \"Jachal\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -937,7 +339,20 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "63-0051-CDI26",
+      "nombre_proceso": "Locacion Inmueble para OFICINA Merlo - Provincia de Buenos Aires",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "30/12/2026 11:01 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "63/000 - Dirección de Contrataciones - ANSES II",
+      "servicio_administrativo_financiero": "850 - Administración Nacional de la Seguridad Social",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -950,7 +365,7 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -963,7 +378,7 @@
       "unidad_ejecutora": "84/88 - DIRECCION DE EDUCACION OPERACIONAL",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -976,7 +391,7 @@
       "unidad_ejecutora": "509/1 - Compras y Contrataciones - Hospital Nac Prof Alejandro Posadas",
       "servicio_administrativo_financiero": "919 - ADMINISTRACION NACIONAL DE ESTABLECIMIENTOS DE SALUD",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -989,7 +404,7 @@
       "unidad_ejecutora": "84/140 - Comando de Brigada de Monte III",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1002,7 +417,7 @@
       "unidad_ejecutora": "37/036 - Destacamento Movil 5",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1015,7 +430,7 @@
       "unidad_ejecutora": "37/036 - Destacamento Movil 5",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1028,7 +443,7 @@
       "unidad_ejecutora": "84/37 - Hospital Militar Regional Córdoba",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1041,7 +456,7 @@
       "unidad_ejecutora": "84/37 - Hospital Militar Regional Córdoba",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1054,7 +469,7 @@
       "unidad_ejecutora": "40/024 - UOC CRV",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1067,7 +482,7 @@
       "unidad_ejecutora": "38/03 - UOC de la Intendencia Naval Puerto Belgrano - Armada Argentina",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1080,7 +495,7 @@
       "unidad_ejecutora": "37/140 - ESCUADRON REFORZADO 66 \"SAN JUAN\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1093,7 +508,7 @@
       "unidad_ejecutora": "40/024 - UOC CRV",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1106,7 +521,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1119,7 +534,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1132,7 +547,7 @@
       "unidad_ejecutora": "38/12 - Comando de la Flota de Mar",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1145,7 +560,7 @@
       "unidad_ejecutora": "37/140 - ESCUADRON REFORZADO 66 \"SAN JUAN\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1158,7 +573,7 @@
       "unidad_ejecutora": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1171,7 +586,7 @@
       "unidad_ejecutora": "38/38 - MINISTERIO DE DEFENSA - ARMADA ARGENTINA - HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DOCTOR PEDRO MALLO",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1184,7 +599,7 @@
       "unidad_ejecutora": "84/08 - Hospital General 602 Campo de Mayo",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1197,7 +612,7 @@
       "unidad_ejecutora": "37/064 - Escuadrón 36 \"Esquel\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1210,7 +625,7 @@
       "unidad_ejecutora": "37/093 - Escuadron Seguridad Vial \"Autopistas Sur\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1223,7 +638,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1236,7 +651,7 @@
       "unidad_ejecutora": "37/140 - ESCUADRON REFORZADO 66 \"SAN JUAN\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1249,7 +664,7 @@
       "unidad_ejecutora": "84/89 - Dirección General de Educación",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1262,7 +677,7 @@
       "unidad_ejecutora": "38/38 - MINISTERIO DE DEFENSA - ARMADA ARGENTINA - HOSPITAL NAVAL BUENOS AIRES CIRUJANO MAYOR DOCTOR PEDRO MALLO",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1275,7 +690,7 @@
       "unidad_ejecutora": "37/140 - ESCUADRON REFORZADO 66 \"SAN JUAN\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1288,7 +703,7 @@
       "unidad_ejecutora": "37/093 - Escuadron Seguridad Vial \"Autopistas Sur\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1301,7 +716,7 @@
       "unidad_ejecutora": "37/140 - ESCUADRON REFORZADO 66 \"SAN JUAN\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1314,7 +729,33 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/21-0423-LPR26",
+      "nombre_proceso": "SERVICIO DE FUMIGACION - OCA - 2DO LLAMADO",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "05/01/2027 08:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "40/021 - UOC RYD",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/21-0422-LPR26",
+      "nombre_proceso": "REPARACION DE PORTONES - 2do LLAMADO - OCA",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "05/01/2027 08:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "40/021 - UOC RYD",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1327,7 +768,7 @@
       "unidad_ejecutora": "84/33 - DIRECCION DE INTELIGENCIA OPERACIONAL",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1340,7 +781,7 @@
       "unidad_ejecutora": "84/33 - DIRECCION DE INTELIGENCIA OPERACIONAL",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1353,7 +794,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1366,7 +807,7 @@
       "unidad_ejecutora": "340/001 - Dirección General de Administración - SSSLD",
       "servicio_administrativo_financiero": "376 - Subsecretaría de Planeamiento Operativo y Servicio Logístico de la Defensa",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1379,7 +820,7 @@
       "unidad_ejecutora": "84/37 - Hospital Militar Regional Córdoba",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1392,7 +833,7 @@
       "unidad_ejecutora": "84/26 - Hospital Militar Central 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1405,7 +846,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1418,7 +859,7 @@
       "unidad_ejecutora": "84/89 - Dirección General de Educación",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1431,7 +872,7 @@
       "unidad_ejecutora": "509/4 - Compras y Contrataciones - Hospital Nac Lic Laura Bonaparte",
       "servicio_administrativo_financiero": "919 - ADMINISTRACION NACIONAL DE ESTABLECIMIENTOS DE SALUD",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1444,7 +885,7 @@
       "unidad_ejecutora": "37/072 - Servicio De Aviación",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1457,7 +898,7 @@
       "unidad_ejecutora": "72/00 - Dirección Administrativa Financiera- EMCFFAA- Dpto de contrataciones",
       "servicio_administrativo_financiero": "371 - Estado Mayor Conjunto (EMCO)",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1470,7 +911,7 @@
       "unidad_ejecutora": "37/024 - Escuadrón 8 \"Alto Uruguay\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1483,7 +924,7 @@
       "unidad_ejecutora": "37/064 - Escuadrón 36 \"Esquel\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1496,7 +937,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1509,7 +950,7 @@
       "unidad_ejecutora": "37/41 - SERVICIO ADMINISTRATIVO FINANCIERO DESCONCENTRADO \"ESCUADRÓN 53 JUJUY\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1522,7 +963,7 @@
       "unidad_ejecutora": "37/014 - Destacamento Movil 2",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1535,7 +976,7 @@
       "unidad_ejecutora": "37/122 - JEFATURA DE REGIÓN VI",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1548,7 +989,7 @@
       "unidad_ejecutora": "37/014 - Destacamento Movil 2",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1561,7 +1002,7 @@
       "unidad_ejecutora": "510 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
       "servicio_administrativo_financiero": "674 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1574,7 +1015,7 @@
       "unidad_ejecutora": "488 - Coordinación de Compras y Contrataciones",
       "servicio_administrativo_financiero": "349 - Procuración del Tesoro de la Nación",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1587,7 +1028,7 @@
       "unidad_ejecutora": "315/000 - Dirección General de Administración - MP",
       "servicio_administrativo_financiero": "362 - Ministerio de Desarrollo Productivo",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1600,7 +1041,7 @@
       "unidad_ejecutora": "92 - Departamento de Compras y Contrataciones- BN",
       "servicio_administrativo_financiero": "116 - Biblioteca Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1613,7 +1054,7 @@
       "unidad_ejecutora": "66/00 - Dirección de Compras, Suministros, Logística y Arquitectura - ANMAT",
       "servicio_administrativo_financiero": "904 - Administración Nacional de Medicamentos, Alimentos y Tecnología Médica - ANMAT",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1626,7 +1067,7 @@
       "unidad_ejecutora": "73 - Direccion General de Administración - CNRT",
       "servicio_administrativo_financiero": "661 - Comisión Nacional de Regulación de Transporte",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1639,7 +1080,7 @@
       "unidad_ejecutora": "38/19 - División Contrataciones del Cuartel General del EMGA",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1652,7 +1093,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1665,7 +1106,7 @@
       "unidad_ejecutora": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1678,7 +1119,7 @@
       "unidad_ejecutora": "84/89 - Dirección General de Educación",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1691,7 +1132,33 @@
       "unidad_ejecutora": "38/22 - Secretaria General de la Armada",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/18-1961-LPR26",
+      "nombre_proceso": "ADQUISICIÓN DE ARTÍCULOS DE LIMPIEZA PARA EL ÁMBITO DE LA VIta BRIGADA DE MONTAÑA",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "06/01/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/18 - Comando de la Brigada de Montaña VI",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/18-1960-LPR26",
+      "nombre_proceso": "ADQUISICIÓN DE ARTÍCULOS DE LIBRERÍA PARA EL ÁMBITO DE LA VIta BRIGADA DE MONTAÑA",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "06/01/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/18 - Comando de la Brigada de Montaña VI",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1704,7 +1171,7 @@
       "unidad_ejecutora": "74/00 - ADMINISTRACIÓN DE PARQUES NACIONALES - COORDINACIÓN DE CONTRATACIONES",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1717,7 +1184,7 @@
       "unidad_ejecutora": "38/01 - ARSENAL NAVAL PUERTO BELGRANO",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1730,7 +1197,7 @@
       "unidad_ejecutora": "494 - Área de Compras y Contrataciones",
       "servicio_administrativo_financiero": "121 - Banco Nacional de Datos Genéticos",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1743,7 +1210,7 @@
       "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/47",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1756,7 +1223,7 @@
       "unidad_ejecutora": "23/000 - Dirección General de Administración - SG",
       "servicio_administrativo_financiero": "301 - Secretaria General de la Presidencia de la Nación",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -1768,6 +1235,19 @@
       "estado": "Publicado",
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/51-0836-CDI26",
+      "nombre_proceso": "\"Adquisición de Elementos de Plomería y Gas para el HOSPITAL AERONÁUTICO CÓRDOBA\"",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "06/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/51",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
@@ -2229,6 +1709,45 @@
       "detail_text": ""
     },
     {
+      "numero_proceso": "84/33-1868-LPR26",
+      "nombre_proceso": "ADQUISICIÓN DE ARTÍCULOS DE LIMPIEZA 1ER TRIMESTRE 2027",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "08/01/2027 08:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/33 - DIRECCION DE INTELIGENCIA OPERACIONAL",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/22-0948-LPU26",
+      "nombre_proceso": "ADQUIRIR UN SERVICIO DE INSPECCIÓN Y MANTENIMIENTO DE ASCENSORES PARA AL CDO BR MTE XII.-",
+      "tipo_proceso": "Licitación Pública",
+      "fecha_apertura": "08/01/2027 08:30 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/22 - Comando de Brigada de Monte XII",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/135-1981-LPR26",
+      "nombre_proceso": "SERVICIO DE REPARACIÓN Y ADECUACIÓN INTEGRAL DE BAÑO - 5.º PISO CASINO SUBOFICIALES \"PALERMO\"",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "08/01/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/135 - Dirección General de Material",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
       "numero_proceso": "84/26-0844-LPU26",
       "nombre_proceso": "ADQUISICIÓN DE VÍVERES FRESCOS, LÁCTEOS Y QUESOS PARA EL H GRAL 601 - HMC",
       "tipo_proceso": "Licitación Pública",
@@ -2237,7 +1756,7 @@
       "unidad_ejecutora": "84/26 - Hospital Militar Central 601",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2250,7 +1769,7 @@
       "unidad_ejecutora": "340/001 - Dirección General de Administración - SSSLD",
       "servicio_administrativo_financiero": "376 - Subsecretaría de Planeamiento Operativo y Servicio Logístico de la Defensa",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2263,7 +1782,7 @@
       "unidad_ejecutora": "40/043 - LICEO AERONAUTICO MILITAR",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2276,7 +1795,7 @@
       "unidad_ejecutora": "84/89 - Dirección General de Educación",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2289,7 +1808,7 @@
       "unidad_ejecutora": "47 - Dpto. de Compras y Servicios- INIDEP",
       "servicio_administrativo_financiero": "607 - Instituto Nacional de Investigación y Desarrollo Pesquero",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2302,7 +1821,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2315,7 +1834,7 @@
       "unidad_ejecutora": "37/093 - Escuadron Seguridad Vial \"Autopistas Sur\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2328,7 +1847,7 @@
       "unidad_ejecutora": "37/049 - Escuadrón 26 \"Barreal\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2341,7 +1860,7 @@
       "unidad_ejecutora": "84/22 - Comando de Brigada de Monte XII",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2354,7 +1873,20 @@
       "unidad_ejecutora": "37/049 - Escuadrón 26 \"Barreal\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/49-1032-CDI26",
+      "nombre_proceso": "“Adquisición de elementos de Limpieza para la BASE AÉREA MILITAR CHAMICAL\"",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "08/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/49",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2367,7 +1899,7 @@
       "unidad_ejecutora": "63/000 - Dirección de Contrataciones - ANSES II",
       "servicio_administrativo_financiero": "850 - Administración Nacional de la Seguridad Social",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2380,7 +1912,7 @@
       "unidad_ejecutora": "64/000 - Departamento de Compras y Contrataciones- SRT",
       "servicio_administrativo_financiero": "852 - Superintendencia de Riesgos del Trabajo",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2393,7 +1925,7 @@
       "unidad_ejecutora": "92 - Departamento de Compras y Contrataciones- BN",
       "servicio_administrativo_financiero": "116 - Biblioteca Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2406,7 +1938,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2419,7 +1951,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2432,7 +1964,7 @@
       "unidad_ejecutora": "37/072 - Servicio De Aviación",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2445,7 +1977,7 @@
       "unidad_ejecutora": "47 - Dpto. de Compras y Servicios- INIDEP",
       "servicio_administrativo_financiero": "607 - Instituto Nacional de Investigación y Desarrollo Pesquero",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2458,7 +1990,7 @@
       "unidad_ejecutora": "68/00 - ANLIS \"DR. CARLOS G. MALBRAN\" - DEPARTAMENTO DE ADMINISTRACION DE BIENES",
       "servicio_administrativo_financiero": "906 - Administración Nacional de Laboratorios e Institutos de Salud “Dr. Carlos Malbrán”",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2471,7 +2003,7 @@
       "unidad_ejecutora": "315/000 - Dirección General de Administración - MP",
       "servicio_administrativo_financiero": "362 - Ministerio de Desarrollo Productivo",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2484,7 +2016,7 @@
       "unidad_ejecutora": "84/22 - Comando de Brigada de Monte XII",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2497,7 +2029,7 @@
       "unidad_ejecutora": "21/000 - Dirección General de Administración - DNM",
       "servicio_administrativo_financiero": "201 - Dirección Nacional de Migraciones",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2510,7 +2042,7 @@
       "unidad_ejecutora": "347/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "343 - Ministerio de Seguridad",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2523,7 +2055,7 @@
       "unidad_ejecutora": "71 - Coordinación de Contrataciones y Patrimonio-SSS",
       "servicio_administrativo_financiero": "914 - Superintendencia de Servicios de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2536,7 +2068,7 @@
       "unidad_ejecutora": "66/00 - Dirección de Compras, Suministros, Logística y Arquitectura - ANMAT",
       "servicio_administrativo_financiero": "904 - Administración Nacional de Medicamentos, Alimentos y Tecnología Médica - ANMAT",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2549,7 +2081,7 @@
       "unidad_ejecutora": "74/28 - Parque Nacional Río Pilcomayo",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2562,7 +2094,20 @@
       "unidad_ejecutora": "37/088 - Escuadron Seguridad Vial \"Balcarce\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "37/100-1250-CDI26",
+      "nombre_proceso": "ADQUISICION DE MATERIALES DE CONSTRUCCIÓN Y ELEMENTOS DE FERRETERÍA.",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "11/01/2027 08:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "37/100 - SERVICIO ADMINISTRATIVO FINANCIERO DESCONCENTRADO \"ESCUADRÓN 59 SANTIAGO DEL ESTERO\"",
+      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2575,7 +2120,7 @@
       "unidad_ejecutora": "74/34 - Direccion de Lucha Contra Incendios Forestales y Emergencias - Administración de Parques Nacionales",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2588,7 +2133,7 @@
       "unidad_ejecutora": "38/6 - INTENDENCIA NAVAL USHUAIA",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2601,7 +2146,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2614,7 +2159,20 @@
       "unidad_ejecutora": "14 - Subgerencia Compras y Contrataciones - Departamento ADQUISICIÓN DE BIENES",
       "servicio_administrativo_financiero": "105 - Comisión Nacional de Energía Atómica",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "37/95-1102-CDI26",
+      "nombre_proceso": "SERVICIO DE EMPRESA CONTROL DE PLAGAS Y DESINFECCIONES (FUMIGACIÓN) PASO INTERNACIONAL SICO",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "11/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "37/095 - Escuadrón 22 \"San Antonio De Los Cobres\"",
+      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2627,7 +2185,7 @@
       "unidad_ejecutora": "37/058 - Escuadrón 31 \"Las Lajas\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2640,7 +2198,7 @@
       "unidad_ejecutora": "14 - Subgerencia Compras y Contrataciones - Departamento ADQUISICIÓN DE BIENES",
       "servicio_administrativo_financiero": "105 - Comisión Nacional de Energía Atómica",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2653,7 +2211,46 @@
       "unidad_ejecutora": "14/2 - Centro Atómico Ezeiza - CNEA",
       "servicio_administrativo_financiero": "105 - Comisión Nacional de Energía Atómica",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/47-0378-LPR26",
+      "nombre_proceso": "“Adquisición de materiales y accesorios de vidriería para la ESCUELA DE AVIACIÓN MILITAR”",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "11/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/47",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/47-0382-LPR26",
+      "nombre_proceso": "\"Adquisición de Elementos de Electricidad para la ESCUELA DE AVIACIÓN MILITAR\"",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "11/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "Departamento Contrataciones Córdoba - UOC 40/47",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "68-0143-CDI26",
+      "nombre_proceso": "Servicio de calibración de equipos de medición de las cabinas de seguridad biológica-UOCCB-",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "11/01/2027 11:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "68/00 - ANLIS \"DR. CARLOS G. MALBRAN\" - DEPARTAMENTO DE ADMINISTRACION DE BIENES",
+      "servicio_administrativo_financiero": "906 - Administración Nacional de Laboratorios e Institutos de Salud “Dr. Carlos Malbrán”",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2666,7 +2263,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2679,7 +2276,7 @@
       "unidad_ejecutora": "58/01 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "servicio_administrativo_financiero": "664 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2692,7 +2289,7 @@
       "unidad_ejecutora": "21/000 - Dirección General de Administración - DNM",
       "servicio_administrativo_financiero": "201 - Dirección Nacional de Migraciones",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2705,7 +2302,7 @@
       "unidad_ejecutora": "21/000 - Dirección General de Administración - DNM",
       "servicio_administrativo_financiero": "201 - Dirección Nacional de Migraciones",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2718,7 +2315,7 @@
       "unidad_ejecutora": "76/000 - Gerencia de Administración y Capital Humano - SIGEN",
       "servicio_administrativo_financiero": "109 - Sindicatura General de la Nación",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2731,7 +2328,7 @@
       "unidad_ejecutora": "58/01 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "servicio_administrativo_financiero": "664 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2743,6 +2340,19 @@
       "estado": "Publicado",
       "unidad_ejecutora": "15 - Subgerencia de Compras y Contrataciones",
       "servicio_administrativo_financiero": "106 - Comisión Nacional de Actividades Espaciales",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/17-0415-LPR26",
+      "nombre_proceso": "ADQUSICION DE HERRAMIENTAS MENORES",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "12/01/2027 08:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "40/017 - I BRIGADA AEREA PALOMAR",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
@@ -2762,6 +2372,19 @@
       "detail_text": ""
     },
     {
+      "numero_proceso": "340/1-0032-LPR26",
+      "nombre_proceso": "SERVICIO DE PRACTICAJE PARA BUQUES DE CAMPAÑA ANTÁRTICA – SOSTÉN LOGÍSTICO ANTÁRTICO",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "12/01/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "340/001 - Dirección General de Administración - SSSLD",
+      "servicio_administrativo_financiero": "376 - Subsecretaría de Planeamiento Operativo y Servicio Logístico de la Defensa",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
       "numero_proceso": "38/6-1453-LPR26",
       "nombre_proceso": "ADQUISICION DE REPUESTOS PARA MANTENIMIENTO MOTORES PRINCIPALES LANCHA RAPIDA A.R.A INDOMITA",
       "tipo_proceso": "Licitación Privada",
@@ -2770,7 +2393,7 @@
       "unidad_ejecutora": "38/6 - INTENDENCIA NAVAL USHUAIA",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2783,7 +2406,7 @@
       "unidad_ejecutora": "39 - Dirección General de Administración- PNA",
       "servicio_administrativo_financiero": "380 - Prefectura Naval Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2796,7 +2419,7 @@
       "unidad_ejecutora": "36 - Departamento de Compras y Contrataciones - CITEDEF",
       "servicio_administrativo_financiero": "372 - Instituto de Investigaciones Científicas y Técnicas para la Defensa",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2809,7 +2432,20 @@
       "unidad_ejecutora": "34/000 - Dirección General de Administración - MHA",
       "servicio_administrativo_financiero": "357 - Ministerio de Economía",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "37/27-1155-CDI26",
+      "nombre_proceso": "ADQUISICIÓN DE NEUMÁTICOS Y BATERÍAS",
+      "tipo_proceso": "Contratación Directa",
+      "fecha_apertura": "12/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "37/027 - Escuadrón 11 \"San Ignacio\"",
+      "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2822,7 +2458,7 @@
       "unidad_ejecutora": "66/00 - Dirección de Compras, Suministros, Logística y Arquitectura - ANMAT",
       "servicio_administrativo_financiero": "904 - Administración Nacional de Medicamentos, Alimentos y Tecnología Médica - ANMAT",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2835,7 +2471,7 @@
       "unidad_ejecutora": "67 - Departamento de compras y contrataciones- INCUCAI",
       "servicio_administrativo_financiero": "905 - Instituto Nacional Central Único Coordinador de Ablación e Implante",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2848,7 +2484,7 @@
       "unidad_ejecutora": "58/01 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "servicio_administrativo_financiero": "664 - Organismo Regulador del Sistema Nacional de Aeropuertos",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2861,7 +2497,7 @@
       "unidad_ejecutora": "507 - Ministerio de Desregulación y Transformación del Estado",
       "servicio_administrativo_financiero": "389 - Ministerio de Desregulación y Transformación del Estado",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2874,7 +2510,46 @@
       "unidad_ejecutora": "84/12 - Dirección de Ingenieros e Infraestructura",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/7-1927-LPR26",
+      "nombre_proceso": "REACONDICIONAMIENTO DEL AULA NRO 2 DE LA ESCUELA DE AVIACIÓN DE EJÉRCITO",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "13/01/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/07 - Dirección de Aviación de Ejercito - Ejercito Argentino",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/39-0416-LPR26",
+      "nombre_proceso": "SERVICIO DE ÁREA PROTEGIDA (CAR)",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "13/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "40/039 - UOC DPTO CDR",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/7-1948-LPR26",
+      "nombre_proceso": "CONTRATACIÓN DEL SERVICIO DE IMPRESIÓN, COPIADO Y DIGITALIZACIÓN DE DOCUMENTOS.",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "13/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/07 - Dirección de Aviación de Ejercito - Ejercito Argentino",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2887,7 +2562,7 @@
       "unidad_ejecutora": "14/2 - Centro Atómico Ezeiza - CNEA",
       "servicio_administrativo_financiero": "105 - Comisión Nacional de Energía Atómica",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2900,7 +2575,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2913,7 +2588,7 @@
       "unidad_ejecutora": "315/000 - Dirección General de Administración - MP",
       "servicio_administrativo_financiero": "362 - Ministerio de Desarrollo Productivo",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2926,7 +2601,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2939,7 +2614,7 @@
       "unidad_ejecutora": "510 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
       "servicio_administrativo_financiero": "674 - ENTE NACIONAL REGULADOR DEL GAS Y LA ELECTRICIDAD",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2952,7 +2627,7 @@
       "unidad_ejecutora": "30/00 - División Contrataciones - Policia Federal Argentina",
       "servicio_administrativo_financiero": "326 - Super Intendencia de la Administracion de la Policia Federal",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2965,7 +2640,20 @@
       "unidad_ejecutora": "15 - Subgerencia de Compras y Contrataciones",
       "servicio_administrativo_financiero": "106 - Comisión Nacional de Actividades Espaciales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "23-0024-LPU26",
+      "nombre_proceso": "Renovación de soporte y licenciamientos de equipos de seg. informática y serv. técnico especializado",
+      "tipo_proceso": "Licitación Pública",
+      "fecha_apertura": "14/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "23/000 - Dirección General de Administración - SG",
+      "servicio_administrativo_financiero": "301 - Secretaria General de la Presidencia de la Nación",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2978,7 +2666,33 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "64-0023-LPU26",
+      "nombre_proceso": "SERVICIO DE SOPORTE TECNICO ESPECIALIZADO Y SERVICIOS DE INSTALACION PLATAFORMA CISCO",
+      "tipo_proceso": "Licitación Pública",
+      "fecha_apertura": "14/01/2027 11:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "64/000 - Departamento de Compras y Contrataciones- SRT",
+      "servicio_administrativo_financiero": "852 - Superintendencia de Riesgos del Trabajo",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "80-0086-LPU26",
+      "nombre_proceso": "Provisión y distribución de Bendamustina 25Mg, Fludarabina Fosfato 50Mg, Melfalano 50Mg, y OTROS.",
+      "tipo_proceso": "Licitación Pública",
+      "fecha_apertura": "14/01/2027 11:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
+      "servicio_administrativo_financiero": "310 - Ministerio de Salud",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -2991,7 +2705,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3004,7 +2718,7 @@
       "unidad_ejecutora": "80/000 - Dirección General de Administración - MS",
       "servicio_administrativo_financiero": "310 - Ministerio de Salud",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3017,7 +2731,7 @@
       "unidad_ejecutora": "30/00 - División Contrataciones - Policia Federal Argentina",
       "servicio_administrativo_financiero": "326 - Super Intendencia de la Administracion de la Policia Federal",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3030,7 +2744,7 @@
       "unidad_ejecutora": "16/000 - Dirección General de Administración-ARN",
       "servicio_administrativo_financiero": "112 - Autoridad Regulatoria Nuclear",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3043,7 +2757,7 @@
       "unidad_ejecutora": "84/08 - Hospital General 602 Campo de Mayo",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3056,7 +2770,7 @@
       "unidad_ejecutora": "37/006 - Escuela Superior De Gn \"Grl Br D. M.M. Calderón\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3069,7 +2783,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3082,7 +2796,7 @@
       "unidad_ejecutora": "26/000 - Dirección de Compras y Contrataciones - MRE",
       "servicio_administrativo_financiero": "307 - Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3095,7 +2809,7 @@
       "unidad_ejecutora": "78/000 - División Compras",
       "servicio_administrativo_financiero": "200 - Registro Nacional de las Personas",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3108,7 +2822,20 @@
       "unidad_ejecutora": "67 - Departamento de compras y contrataciones- INCUCAI",
       "servicio_administrativo_financiero": "905 - Instituto Nacional Central Único Coordinador de Ablación e Implante",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "40/39-0208-LPU26",
+      "nombre_proceso": "ADQUISICIÓN DE REACTIVOS PARA ENDOCRINOLOGÍA Y PROTEINOGRAMA CON EQUIPOS EN COMODATO PARA EL H.A.C.",
+      "tipo_proceso": "Licitación Pública",
+      "fecha_apertura": "18/01/2027 10:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "40/039 - UOC DPTO CDR",
+      "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3121,7 +2848,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3134,7 +2861,7 @@
       "unidad_ejecutora": "392/000 - Dirección General de Administración - AABE",
       "servicio_administrativo_financiero": "205 - Agencia de Administración de Bienes del Estado",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3147,7 +2874,7 @@
       "unidad_ejecutora": "67 - Departamento de compras y contrataciones- INCUCAI",
       "servicio_administrativo_financiero": "905 - Instituto Nacional Central Único Coordinador de Ablación e Implante",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3160,7 +2887,7 @@
       "unidad_ejecutora": "92 - Departamento de Compras y Contrataciones- BN",
       "servicio_administrativo_financiero": "116 - Biblioteca Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3173,7 +2900,7 @@
       "unidad_ejecutora": "92 - Departamento de Compras y Contrataciones- BN",
       "servicio_administrativo_financiero": "116 - Biblioteca Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3186,7 +2913,7 @@
       "unidad_ejecutora": "14 - Subgerencia Compras y Contrataciones - Departamento ADQUISICIÓN DE BIENES",
       "servicio_administrativo_financiero": "105 - Comisión Nacional de Energía Atómica",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3199,7 +2926,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3212,7 +2939,7 @@
       "unidad_ejecutora": "92 - Departamento de Compras y Contrataciones- BN",
       "servicio_administrativo_financiero": "116 - Biblioteca Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3225,7 +2952,7 @@
       "unidad_ejecutora": "40/028 - AREA DE MATERIAL \"RIO IV\"",
       "servicio_administrativo_financiero": "381 - Estado Mayor General de La Fuerza Aérea",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3238,7 +2965,7 @@
       "unidad_ejecutora": "67 - Departamento de compras y contrataciones- INCUCAI",
       "servicio_administrativo_financiero": "905 - Instituto Nacional Central Único Coordinador de Ablación e Implante",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3251,7 +2978,7 @@
       "unidad_ejecutora": "49/00 - Instituto Nacional de Vitivinicultura",
       "servicio_administrativo_financiero": "609 - Instituto Nacional de Vitivinicultura",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3264,7 +2991,7 @@
       "unidad_ejecutora": "15 - Subgerencia de Compras y Contrataciones",
       "servicio_administrativo_financiero": "106 - Comisión Nacional de Actividades Espaciales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3277,7 +3004,7 @@
       "unidad_ejecutora": "84/21 - Comando Brigada Mecanizada XI",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3290,7 +3017,7 @@
       "unidad_ejecutora": "84/21 - Comando Brigada Mecanizada XI",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3303,7 +3030,7 @@
       "unidad_ejecutora": "487 - División Compras y Suministros - Superintendencia de Bienestar de la Policia Federal Argentina",
       "servicio_administrativo_financiero": "403 - Superintendencia de Bienestar de la Policia Federal Argentina",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3316,7 +3043,7 @@
       "unidad_ejecutora": "315/000 - Dirección General de Administración - MP",
       "servicio_administrativo_financiero": "362 - Ministerio de Desarrollo Productivo",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3329,7 +3056,7 @@
       "unidad_ejecutora": "44/000 - Gerencia de Servicios Centrales - CNV",
       "servicio_administrativo_financiero": "602 - Comisión Nacional de Valores",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3342,7 +3069,7 @@
       "unidad_ejecutora": "84/21 - Comando Brigada Mecanizada XI",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3355,7 +3082,7 @@
       "unidad_ejecutora": "74/8 - Parque Nacional Los Glaciares",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3368,7 +3095,7 @@
       "unidad_ejecutora": "74/8 - Parque Nacional Los Glaciares",
       "servicio_administrativo_financiero": "107 - Administración de Parques Nacionales",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3381,7 +3108,7 @@
       "unidad_ejecutora": "46/21 - 21° La Pampa - DNV",
       "servicio_administrativo_financiero": "604 - Dirección Nacional de Vialidad",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3394,7 +3121,7 @@
       "unidad_ejecutora": "37/125 - SERVICIO ADMINISTRATIVO FINANCIERO DESCONCENTRADO \"ESCUADRÓN 45 SALTA\"",
       "servicio_administrativo_financiero": "375 - Gendarmeria Nacional",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3407,7 +3134,7 @@
       "unidad_ejecutora": "38/17 - Escuela Naval Militar",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3420,7 +3147,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3433,7 +3160,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3446,7 +3173,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3459,7 +3186,7 @@
       "unidad_ejecutora": "30/00 - División Contrataciones - Policia Federal Argentina",
       "servicio_administrativo_financiero": "326 - Super Intendencia de la Administracion de la Policia Federal",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3472,7 +3199,7 @@
       "unidad_ejecutora": "38/17 - Escuela Naval Militar",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3485,7 +3212,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl08$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3498,7 +3225,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl09$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3511,7 +3238,7 @@
       "unidad_ejecutora": "38/27 - Agrupación Servicios de Cuartel",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl10$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3524,7 +3251,7 @@
       "unidad_ejecutora": "34/000 - Dirección General de Administración - MHA",
       "servicio_administrativo_financiero": "357 - Ministerio de Economía",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3537,7 +3264,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3550,7 +3277,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl03$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3563,7 +3290,7 @@
       "unidad_ejecutora": "84/23 - Escuela de Suboficiales del Ejercito Sargento Cabral - Estado Mayor General del Ejercito",
       "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl04$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3576,7 +3303,7 @@
       "unidad_ejecutora": "38/27 - Agrupación Servicios de Cuartel",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
       "process_url": "",
-      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl05$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     },
@@ -3588,6 +3315,19 @@
       "estado": "Publicado",
       "unidad_ejecutora": "38/27 - Agrupación Servicios de Cuartel",
       "servicio_administrativo_financiero": "379 - Estado Mayor General de la Armada",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl06$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/89-1801-LPR26",
+      "nombre_proceso": "Contratación de servicios de ceremonial",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "05/02/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/89 - Dirección General de Educación",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl07$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
@@ -3642,6 +3382,19 @@
       "servicio_administrativo_financiero": "452 - Servicio Metereológico Nacional",
       "process_url": "",
       "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl11$lnkNumeroProceso','')",
+      "detail_status": "NO_DIRECT_URL",
+      "detail_text": ""
+    },
+    {
+      "numero_proceso": "84/89-1802-LPR26",
+      "nombre_proceso": "Contratación de servicios de mantenimiento y reparación de vehículos",
+      "tipo_proceso": "Licitación Privada",
+      "fecha_apertura": "12/02/2027 09:00 Hrs.",
+      "estado": "Publicado",
+      "unidad_ejecutora": "84/89 - Dirección General de Educación",
+      "servicio_administrativo_financiero": "374 - Estado Mayor General del Ejercito",
+      "process_url": "",
+      "process_href": "javascript:__doPostBack('ctl00$CPH1$GridListaPliegosAperturaProxima$ctl02$lnkNumeroProceso','')",
       "detail_status": "NO_DIRECT_URL",
       "detail_text": ""
     }
